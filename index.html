@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <title>Dungeon</title>
+    <style>
+      html,
+      body {
+        padding: 0px;
+        margin: 0px;
+        background-color: black;
+      }
+
+      button {
+        background-color: #333;
+        color: white;
+        margin: 5px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+        width: 100px;
+      }
+
+      button:hover {
+        background-color: #555;
+      }
+      
+      #gameCanvas {
+        border: 1px solid #ffffff;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div>
+      <canvas width="500" height="500" id="gameCanvas"></canvas>
+      <canvas width="500" height="500" id="hudCanvas"></canvas>
+    </div>
+    <div id="moveButtons">
+      <div>
+        <button id="turnLeft">Turn Left <br />↺</button>
+        <button id="moveUp">Move Forward <br />↑</button>
+        <button id="turnRight">Turn Right <br />↻</button>
+      </div>
+      <div>
+        <button id="moveLeft">Strafe Left <br />←</button>
+        <button id="moveDown">Move Backward <br />↓</button>
+        <button id="moveRight">Strafe Right <br />→</button>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
